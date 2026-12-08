@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solutions &amp; Glossary — The Climate Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand"><span class="brand-dot"></span> The Climate Atlas</a>
+      <nav class="nav-links">
+        <a href="index.html">Overview</a>
+        <a href="data.html">Data Explorer</a>
+        <a href="causes.html">Causes &amp; Impacts</a>
+        <a href="solutions.html" class="active">Solutions &amp; Glossary</a>
+        <button id="themeToggle" class="theme-btn" type="button" onclick="toggleDarkMode()">Dark Edition</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="section-header" style="margin-top: 32px;">
+      <span class="kicker" style="color: var(--accent-sage);">Mitigation &amp; Reference</span>
+      <h1>Climate Solutions, Glossary &amp; Sources</h1>
+      <p>Practical decarbonization pathways, essential scientific definitions, and primary international data repositories.</p>
+    </div>
+
+    <!-- Visual Feature: Clean Energy & Forest Restoration -->
+    <section class="split-feature">
+      <div>
+        <img src="images/renewable-forest.jpg" alt="Solar array framed by restored evergreen forest hills at dusk" class="feature-img">
+        <p class="img-caption">Pairing utility-scale clean electricity with ecosystem restoration forms the backbone of Net-Zero pathways.</p>
+      </div>
+      <div>
+        <span class="kicker" style="color: var(--accent-sage);">Decarbonization Pathways</span>
+        <h2 style="margin-top: 4px;">Transitioning to Net-Zero</h2>
+        <p>
+          Stabilizing global temperatures requires reaching <strong>Net-Zero CO₂ emissions</strong>—cutting fossil fuel
+          emissions as close to zero as possible while balancing remaining emissions through natural and technological carbon removal.
+        </p>
+        <p>
+          Rapidly falling costs for solar photovoltaics, wind turbines, and grid-scale batteries make clean electrification
+          the fastest near-term lever across power, transport, and buildings.
+        </p>
+      </div>
+    </section>
+
+    <!-- Action Pillars -->
+    <section class="section-block">
+      <h2>Six Key Mitigation Pillars</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <h3>1. Renewable Electricity</h3>
+          <p>Replacing coal and gas generation with solar, wind, hydropower, and geothermal energy.</p>
+        </article>
+        <article class="card">
+          <h3>2. Clean Mobility</h3>
+          <p>Electrifying passenger vehicles, expanding high-speed rail and public transit, and developing clean aviation fuels.</p>
+        </article>
+        <article class="card">
+          <h3>3. Building &amp; Industrial Efficiency</h3>
+          <p>Upgrading insulation, deploying electric heat pumps, and modernizing steel and cement manufacturing.</p>
+        </article>
+        <article class="card">
+          <h3>4. Forest &amp; Wetland Protection</h3>
+          <p>Halting deforestation and restoring mangroves, peatlands, and native forests that store vast carbon reserves.</p>
+        </article>
+        <article class="card">
+          <h3>5. Sustainable Agriculture</h3>
+          <p>Improving soil carbon sequestration, reducing food waste, and optimizing fertilizer and livestock management.</p>
+        </article>
+        <article class="card">
+          <h3>6. Global Climate Policy</h3>
+          <p>Strengthening national commitments under the Paris Agreement to align finance and regulation with 2050 Net-Zero goals.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Glossary -->
+    <section class="section-block">
+      <h2>Key Climate Terminology</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <h3>Greenhouse Effect</h3>
+          <p>The physical process by which atmospheric gases trap outgoing infrared heat from Earth’s surface, warming the lower atmosphere.</p>
+        </article>
+        <article class="card">
+          <h3>Carbon Sink</h3>
+          <p>Any natural or artificial reservoir—such as forests, oceans, or healthy soils—that absorbs more carbon than it releases.</p>
+        </article>
+        <article class="card">
+          <h3>Albedo Effect</h3>
+          <p>The fraction of sunlight a surface reflects; bright snow and ice reflect solar energy, whereas dark ocean water absorbs it.</p>
+        </article>
+        <article class="card">
+          <h3>Net-Zero Emissions</h3>
+          <p>A state in which human-caused greenhouse gas emissions are balanced by removing an equivalent amount from the atmosphere.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Scientific References -->
+    <section class="card">
+      <h3>Primary Scientific Organizations &amp; Reports</h3>
+      <ul style="margin: 12px 0 0; padding-left: 20px; color: var(--ink-muted);">
+        <li><strong>IPCC:</strong> Intergovernmental Panel on Climate Change — <em>AR6 Synthesis Report</em></li>
+        <li><strong>NASA:</strong> Global Climate Change — <em>Vital Signs of the Planet</em></li>
+        <li><strong>WMO:</strong> World Meteorological Organization — <em>State of the Global Climate</em></li>
+        <li><strong>NOAA:</strong> Global Monitoring Laboratory — <em>Mauna Loa CO₂ Record</em></li>
+        <li><strong>UNFCCC &amp; UNEP:</strong> <em>The Paris Agreement</em> &amp; <em>Emissions Gap Report</em></li>
+      </ul>
+    </section>
+
+    <footer>
+      <span><strong>The Climate Atlas</strong> &bull; Complete 4-Page Static Web Edition</span>
+      <span><a href="index.html" style="color: var(--accent-ocean); font-weight: 600;">&larr; Back to Overview</a></span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

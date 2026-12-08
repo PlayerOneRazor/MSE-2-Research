@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Climate Atlas — Global Climate Research</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand"><span class="brand-dot"></span> The Climate Atlas</a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Overview</a>
+        <a href="data.html">Data Explorer</a>
+        <a href="causes.html">Causes &amp; Impacts</a>
+        <a href="solutions.html">Solutions &amp; Glossary</a>
+        <button id="themeToggle" class="theme-btn" type="button" onclick="toggleDarkMode()">Dark Edition</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero with atmospheric Earth horizon background -->
+    <section class="hero" style="background-image: url('images/hero-earth.jpg');">
+      <div class="hero-content">
+        <span class="kicker">Planetary Synthesis &bull; 1850–2025</span>
+        <h1>Understanding Earth’s Changing Climate</h1>
+        <p>
+          An evidence-based synthesis of atmospheric carbon records, ocean heat uptake, polar ice loss,
+          and the pathways available to stabilize global temperatures.
+        </p>
+        <a href="data.html" class="btn-primary">Explore Historical Data &rarr;</a>
+      </div>
+    </section>
+
+    <!-- Key Vital Signs -->
+    <section class="stats-grid" aria-label="2025 Planetary Vital Signs">
+      <article class="stat-card">
+        <div class="stat-label">Atmospheric CO₂ (2025)</div>
+        <div class="stat-value terra">425 ppm</div>
+        <div class="stat-note">Highest concentration in at least 800,000 years</div>
+      </article>
+      <article class="stat-card">
+        <div class="stat-label">Global Warming Anomaly</div>
+        <div class="stat-value ocean">+1.42 °C</div>
+        <div class="stat-note">Above the 1850–1900 pre-industrial baseline</div>
+      </article>
+      <article class="stat-card">
+        <div class="stat-label">Mean Sea Level Rise</div>
+        <div class="stat-value sage">+228 mm</div>
+        <div class="stat-note">Cumulative global rise since 1900</div>
+      </article>
+    </section>
+
+    <!-- Editorial Feature with Glacier Photo -->
+    <section class="split-feature">
+      <div>
+        <img src="images/glacier-ice.jpg" alt="Polar glacier and floating icebergs in an Arctic fjord" class="feature-img">
+        <p class="img-caption">High-latitude glaciers and polar ice sheets are losing hundreds of billions of metric tons of ice annually.</p>
+      </div>
+      <div>
+        <span class="kicker" style="color: var(--accent-ocean);">Research Overview</span>
+        <h2 style="margin-top: 4px;">The Enhanced Greenhouse Effect</h2>
+        <p>
+          Naturally, Earth’s atmosphere traps a portion of outgoing infrared radiation through the
+          <strong>natural greenhouse effect</strong>, keeping average surface temperatures habitable. Since the
+          Industrial Revolution, however, large-scale combustion of coal, oil, and natural gas has sharply
+          increased atmospheric carbon dioxide (CO₂), methane (CH₄), and nitrous oxide (N₂O).
+        </p>
+        <p>
+          Under the <strong>2015 Paris Agreement</strong>, nearly 200 nations committed to holding long-term global
+          temperature rise well below <strong>2.0 °C</strong> above pre-industrial levels while pursuing efforts to
+          limit warming to <strong>1.5 °C</strong>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Core Scientific Pillars -->
+    <section class="section-block">
+      <div class="section-header">
+        <h2>Four Core Scientific Findings</h2>
+        <p>Independent lines of satellite, ice-core, and oceanographic evidence confirm rapid planetary warming.</p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card">
+          <span class="badge">Ice Core Archive</span>
+          <h3>800,000-Year CO₂ Peak</h3>
+          <p>Antarctic ice cores preserve ancient air bubbles showing that modern atmospheric CO₂ has surpassed every natural cycle of the past 800 millennia.</p>
+        </article>
+        <article class="card">
+          <span class="badge">Ocean Heat Sink</span>
+          <h3>Over 90% Heat Absorbed</h3>
+          <p>Earth’s oceans have absorbed more than 90% of excess greenhouse heat trapped since the 1970s, buffering air temperatures at the cost of marine heatwaves.</p>
+        </article>
+        <article class="card">
+          <span class="badge">Instrumental Record</span>
+          <h3>Warmest Decade on Record</h3>
+          <p>The period from 2015 to 2025 encompasses the warmest years ever recorded, with 2024 briefly crossing +1.52 °C above pre-industrial levels.</p>
+        </article>
+        <article class="card">
+          <span class="badge">Cryosphere Loss</span>
+          <h3>Accelerating Ice Retreat</h3>
+          <p>Mountain glaciers worldwide alongside the Greenland and Antarctic ice sheets are shedding mass at accelerating rates, driving global sea level rise.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <span><strong>The Climate Atlas</strong> &bull; Static Scientific Web Publication</span>
+      <span>Next: <a href="data.html" style="color: var(--accent-ocean); font-weight: 600;">Interactive Data Explorer &rarr;</a></span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
