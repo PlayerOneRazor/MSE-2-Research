@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Causes &amp; Impacts — The Climate Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand"><span class="brand-dot"></span> The Climate Atlas</a>
+      <nav class="nav-links">
+        <a href="index.html">Overview</a>
+        <a href="data.html">Data Explorer</a>
+        <a href="causes.html" class="active">Causes &amp; Impacts</a>
+        <a href="solutions.html">Solutions &amp; Glossary</a>
+        <button id="themeToggle" class="theme-btn" type="button" onclick="toggleDarkMode()">Dark Edition</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="section-header" style="margin-top: 32px;">
+      <span class="kicker" style="color: var(--accent-terra);">Drivers &amp; Consequences</span>
+      <h1>Primary Causes &amp; Observed Global Impacts</h1>
+      <p>How human energy, land-use, and industrial systems alter Earth’s radiation balance—and how ecosystems respond.</p>
+    </div>
+
+    <!-- Human Drivers -->
+    <section class="section-block">
+      <h2>Human Drivers of Emissions</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <span class="badge">~75% of Emissions</span>
+          <h3>Burning Fossil Fuels</h3>
+          <p>Combustion of coal, oil, and natural gas for electricity and heating remains the largest single source of global greenhouse gases.</p>
+        </article>
+        <article class="card">
+          <span class="badge">Heavy Sectors</span>
+          <h3>Transport &amp; Industry</h3>
+          <p>Road vehicles, aviation, maritime shipping, and cement and steel production release billions of tons of CO₂ each year.</p>
+        </article>
+        <article class="card">
+          <span class="badge">~10–12% of Emissions</span>
+          <h3>Deforestation &amp; Land Use</h3>
+          <p>Clearing tropical and temperate forests for agriculture or timber releases stored carbon while removing vital natural carbon sinks.</p>
+        </article>
+        <article class="card">
+          <span class="badge">Methane &amp; N₂O</span>
+          <h3>Agriculture &amp; Livestock</h3>
+          <p>Ruminant livestock release potent methane gas, while synthetic nitrogen fertilizers emit long-lived nitrous oxide.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Ocean Visual Feature -->
+    <section class="split-feature">
+      <div>
+        <span class="kicker" style="color: var(--accent-ocean);">Marine &amp; Coastal Systems</span>
+        <h2 style="margin-top: 4px;">Ocean Warming &amp; Acidification</h2>
+        <p>
+          As excess atmospheric CO₂ dissolves into seawater, it forms carbonic acid—making global oceans roughly
+          <strong>30% more acidic</strong> than in pre-industrial times. Combined with prolonged marine heatwaves,
+          acidification triggers mass coral bleaching and weakens shells of marine organisms.
+        </p>
+        <p>
+          Simultaneously, thermal expansion of warming water and melting land ice accelerate coastal erosion and
+          storm-surge flooding worldwide.
+        </p>
+      </div>
+      <div>
+        <img src="images/ocean-reef.jpg" alt="Sunbeams illuminating a deep ocean coral reef" class="feature-img">
+        <p class="img-caption">Coral reefs support roughly a quarter of all marine species yet face acute thermal stress.</p>
+      </div>
+    </section>
+
+    <!-- Broader Impacts -->
+    <section class="section-block">
+      <h2>Observed Physical &amp; Ecological Impacts</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <h3>Extreme Heatwaves</h3>
+          <p>Heatwaves across land and urban centers have become significantly more frequent, longer-lasting, and more intense.</p>
+        </article>
+        <article class="card">
+          <h3>Intensified Water Cycle</h3>
+          <p>Warmer air holds roughly 7% more moisture per degree Celsius, fueling heavier downpours alongside severe regional droughts.</p>
+        </article>
+        <article class="card">
+          <h3>Food &amp; Biodiversity Risks</h3>
+          <p>Shifting climate zones stress staple crop yields, alter freshwater availability, and force terrestrial and marine species to migrate.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <span><strong>The Climate Atlas</strong> &bull; IPCC AR6 Synthesis Findings</span>
+      <span>Next: <a href="solutions.html" style="color: var(--accent-ocean); font-weight: 600;">Solutions &amp; Glossary &rarr;</a></span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

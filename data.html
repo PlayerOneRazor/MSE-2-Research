@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Explorer — The Climate Atlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand"><span class="brand-dot"></span> The Climate Atlas</a>
+      <nav class="nav-links">
+        <a href="index.html">Overview</a>
+        <a href="data.html" class="active">Data Explorer</a>
+        <a href="causes.html">Causes &amp; Impacts</a>
+        <a href="solutions.html">Solutions &amp; Glossary</a>
+        <button id="themeToggle" class="theme-btn" type="button" onclick="toggleDarkMode()">Dark Edition</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="section-header" style="margin-top: 32px;">
+      <span class="kicker" style="color: var(--accent-ocean);">Instrumental &amp; Satellite Record</span>
+      <h1>Historical Climate Data Explorer (1980–2025)</h1>
+      <p>Scrub the timeline slider, use the year selector, or click any row in the archive table below to inspect planetary indicators.</p>
+    </div>
+
+    <!-- Interactive Synchronized Lookup -->
+    <section class="explorer-panel">
+      <div class="controls-row">
+        <label for="yearSelect"><strong>Select Year:</strong></label>
+        <select id="yearSelect" aria-label="Select climate record year"></select>
+        <input id="yearSlider" type="range" min="0" max="8" value="8" aria-label="Timeline scrubber">
+      </div>
+
+      <div class="stats-grid" style="margin-bottom: 18px;">
+        <div class="stat-card">
+          <div class="stat-label">Atmospheric CO₂</div>
+          <div id="outCo2" class="stat-value terra">425 ppm</div>
+          <div class="bar-track"><div id="barCo2" class="bar-fill" style="background: var(--accent-terra); width: 85%;"></div></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Temp Anomaly (vs. 1850–1900)</div>
+          <div id="outTemp" class="stat-value ocean">+1.42 °C</div>
+          <div class="bar-track"><div id="barTemp" class="bar-fill" style="background: var(--accent-ocean); width: 71%;"></div></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Sea Level Change (vs. 1900)</div>
+          <div id="outSea" class="stat-value sage">+228 mm</div>
+          <div class="bar-track"><div id="barSea" class="bar-fill" style="background: var(--accent-sage); width: 88%;"></div></div>
+        </div>
+      </div>
+
+      <div style="background: var(--bg-tint); padding: 14px 18px; border-radius: 8px; border-left: 4px solid var(--accent-ocean);">
+        <strong>Research Observation:</strong> <span id="outNote"></span>
+      </div>
+    </section>
+
+    <!-- Full Historical Table -->
+    <section class="section-block">
+      <div class="section-header">
+        <h2>Complete Benchmark Dataset</h2>
+        <p>Click any row to highlight it and load its metrics into the inspector above.</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Year</th>
+              <th>CO₂ (ppm)</th>
+              <th>Temp Anomaly (°C)</th>
+              <th>Sea Level Rise (mm)</th>
+              <th>Key Scientific Observation</th>
+            </tr>
+          </thead>
+          <tbody id="climateTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      <span><strong>The Climate Atlas</strong> &bull; NOAA, NASA &amp; WMO Benchmark Series</span>
+      <span>Next: <a href="causes.html" style="color: var(--accent-ocean); font-weight: 600;">Causes &amp; Impacts &rarr;</a></span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
